@@ -14,6 +14,12 @@ class carrinho{
         this.produtos.push(produto)
     }
 
+    listarProdutos(){
+        return this.produtos
+    }
+    calcularTotal(){
+        return this.produtos.reduce((total, p) => total + p.preco, 0)
+    }
 }
 
 class pagamento{
